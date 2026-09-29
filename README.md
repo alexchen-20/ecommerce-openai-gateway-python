@@ -49,3 +49,7 @@ The code stays simple on purpose. Here is what to set up before going live. The 
 **Ecommerce OpenAI Gateway Python: AI calls & cost**
 
 For Ecommerce OpenAI Gateway Python, the AI is OpenAI-compatible: keep your OpenAI client, just set `base_url="https://api.infrai.cc/v1"`. `model:"auto"` routes to the best/cheapest live vendor; pin `"deepseek-chat"`/`"gpt-4o-mini"` when you need to. Every response carries cost/vendor in the extra `infrai` field + `X-Infrai-*` headers; pick the cheapest model that works and watch `GET /v1/account/usage`.
+
+## Further reading
+
+- [LLM JSON Schema Failures: 4 Gates for Missing Fields, Null Values, Enum Mismatch](docs/llm-json-schema-failures-4-gates-for-missing-fiel-1194h4.md)
